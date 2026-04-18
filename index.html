@@ -3,33 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>gym fitness</title>
-</head>
-<body style="font-family: Arial, Helvetica, sans-serif;
-background-color:#f0f0f0;">
-<header style="background-color: black;
-color: white;">
-<h1 style="text-align: center;">welcome to our gym</h1></header>
+    <title>my restaurant</title>
+    <link rel="stylesheet" href="styling.css">
+<style>
+    /*universal selector*/
+    *{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    #logo{
+        color: rgb(255, 0, 0);
+        text-align: center;
+    }
+    .special{
+        background: rgba(0, 0, 0, 0.1);
+    }
+    nav a{
+        text-decoration: none;
+        color: rgb(7, 227, 18);
+    }
+    footer{
+        background: hsl(200, 50%, 40%);
 
-<nav>
-    <a href="index.html">home</a>&nbsp;&nbsp;
-    <a href="about.html">about_us</a>&nbsp;&nbsp;
-    <a href="services.html">services</a>&nbsp;&nbsp;
-    <a href="contact.html">contact_us</a>
-</nav>
-<main><h2>the quality of this gym</h2>
-    <p>gym fitness  can help you to be the best shape of yourself 
-        it will also improve for finedeness and tone your shape.
-        <h3>why you will chose us ?</h3>
+    }
+    .hours{
+        background:#f4f4f4;
+    }
+
+</style>
+</head>
+<body style="background-color: bisque;">
+    <header><h1 id="logo">saabira restaurant</h1></header>
+    <nav>
         <ul>
-            <li>best coaches</li>
-            <li>slimming drinks</li>
-            <li>high quality machines</li> 
-            <li>motivatinal speach</li>
+            <li><a href="index.html">home</a></li>&nbsp;
+            <li><a href="menu.html">menu</a></li>&nbsp;
         </ul>
-    </p>
-</main>
-<footer style="background-color: black;
-color: white; text-align: center;">&copy;no copy right all rights reserved to the owner</footer>   
+    </nav>
+    <main>
+        <h2>welcome to our restaurant</h2>
+        <p style="color: green;">we sell the best food you can find this town</p>
+        <div class="special">
+            <h3>special offers we make</h3>
+            <p>if you puy one pizza you can get one for free</p>
+        </div>
+        <div class="hours">
+            <h3>hours we work</h3>
+            <p style="background-color: rgb(154, 14, 14);"> we work full time and also part time</p>
+            
+               <p>monday_wednesday:8:00am_11:59pm
+                thrusday_friday:9:00am_3:00am</p> 
+        
+        </div>
+        <h3>what you can get in our menu</h3>
+        <li>pizza</li>
+        <li>chicken and chips</li>
+        <li>jung foods</li>
+        <li>all types of coffe</li>
+        <li>all types of food</li>
+        <li>desserts and sweats</li> <hr>
+
+    </main>
+    <footer>
+        <p>&copy; all rights to saabira 2026 </p>
+    </footer>
 </body>
 </html>

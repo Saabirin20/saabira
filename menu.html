@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>restaurant menu</title>
+    <link rel="stylesheet" href="styling.css">
+    <style>
+        /*universal selector*/
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #logo{
+            color: rgb(255, 0, 0);
+            text-align: center;
+        }
+        nav a{
+            text-decoration: none;
+            color: blue;
+        }
+        .special{
+            background: rgba(0, 0, 0, 0.1);
+        }
+        h2{
+            text-align: center;
+            font-weight: bold;
+            font-style: italic;
+        }
+        footer{
+            background: hsl(200, 50%, 40%);
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body style="background-color: bisque;">
+   <header><h1 id="logo">saabira restaurant</h1></header> 
+   <nav>
+    <ul>
+        <li><a href="index.html">home</a></li>&nbsp;
+        <li><a href="menu.html">menu</a></li>&nbsp;
+    </ul>
+   </nav>
+   <main>
+    <h2>our menu</h2> <hr>
+    <div class="special">
+    <h3>today's special</h3>
+    <p>baked chicken with banana</p>
+    </div>
+    <h3>menu items</h3>
+    <dl>
+        <dt style="color: rgb(10, 10, 206);">pizza</dt>
+        <dd>cheese pizza with extra meat</dd>
+        <dt style="color: rgb(17, 21, 235);">buger</dt>
+        <dd>bread with meat and some sauce</dd>
+        <dt style="color: rgb(34, 4, 157);">somali pasta</dt>
+        <dd>pasta with sauce and banana</dd>
+    </dl>
+   </main>
+   <footer>
+    <p>&copy; all rights to saabira 2026</p>
+   </footer>
+</body>
+</html>
